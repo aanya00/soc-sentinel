@@ -25,23 +25,23 @@ SOC Sentinel provides a safe and interactive environment where users can configu
 
 ### Home Screen
 
-![Home Screen](home-page.png)
+![Home Screen](home-page.png.png)
 
 ### Basic Setup
 
-![Setup Page](setup-page.png)
+![Setup Page](setup-page.png.png)
 
 ### Traffic Configuration
 
-![Traffic Mix](traffic-mix.png)
+![Traffic Mix](traffic-mix.png.png)
 
 ### SOC Simulation
 
-![Simulation](simulation-page.png)
+![Simulation](simulation-page.png.png)
 
 ### SOC Report Card
 
-![Report Card](report-card.png)
+![Report Card](report-card.png.png)
 
 ---
 
